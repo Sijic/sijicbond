@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="110" viewBox="0 0 400 110" role="img" aria-label="Cartesia">
+  <g fill="#ffffff">
+    <ellipse cx="38" cy="31" rx="7" ry="21"/>
+    <ellipse cx="38" cy="31" rx="7" ry="21" transform="rotate(45 38 55)"/>
+    <ellipse cx="38" cy="31" rx="7" ry="21" transform="rotate(90 38 55)"/>
+    <ellipse cx="38" cy="31" rx="7" ry="21" transform="rotate(135 38 55)"/>
+    <ellipse cx="38" cy="31" rx="7" ry="21" transform="rotate(180 38 55)"/>
+    <ellipse cx="38" cy="31" rx="7" ry="21" transform="rotate(225 38 55)"/>
+    <ellipse cx="38" cy="31" rx="7" ry="21" transform="rotate(270 38 55)"/>
+    <ellipse cx="38" cy="31" rx="7" ry="21" transform="rotate(315 38 55)"/>
+  </g>
+  <text x="88" y="87" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="700" letter-spacing="-3" textLength="302" lengthAdjust="spacingAndGlyphs">cartesia</text>
+</svg>
